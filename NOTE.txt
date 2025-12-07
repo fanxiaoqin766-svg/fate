@@ -1,0 +1,1 @@
+Please copy the content of App.tsx, types.ts, services/gemini.ts from the chat into this folder.
